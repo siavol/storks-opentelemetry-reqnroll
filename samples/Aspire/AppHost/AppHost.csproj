@@ -12,6 +12,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Aspire.Hosting.PostgreSQL" />
+    <PackageReference Include="Grpc.Tools" VersionOverride="2.86.0" />
     <ProjectReference Include="..\Orders.Api\Orders.Api.csproj" />
     <ProjectReference Include="..\Pricing.Api\Pricing.Api.csproj" />
   </ItemGroup>
