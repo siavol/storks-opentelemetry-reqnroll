@@ -12,6 +12,9 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Aspire.Hosting.PostgreSQL" />
+    <PackageReference Include="Google.Protobuf" VersionOverride="3.37.1" />
+    <PackageReference Include="Grpc.Tools" VersionOverride="2.86.0" />
+    <PackageReference Include="OpenTelemetry.Extensions.Hosting" VersionOverride="1.22.0" />
     <ProjectReference Include="..\Orders.Api\Orders.Api.csproj" />
     <ProjectReference Include="..\Pricing.Api\Pricing.Api.csproj" />
   </ItemGroup>
